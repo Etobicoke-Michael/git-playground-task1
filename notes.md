@@ -16,4 +16,4 @@ Possibly unintended:
 - "Usage:" to "Use:" looks like an accidental edit, since "Usage:" is the normal wording.
 - The timeout change is deliberate if 16 is what you meant; nothing else explains the new value.
 
-Yes Claude caught my changes to the edit Use instead of Usage so this was a good example of Claude's capabilities
+Yes, Claude caught the stray change: "Usage:" became "Use:". After that review, I also renamed the variable `ok` to `removed` in `notes.js`.
